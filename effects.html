@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Effects Showcase</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .effect-box {
+      width: 200px;
+      height: 200px;
+      background-color: #fff;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: all 0.4s ease;
+      text-align: center;
+      font-weight: bold;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    /* Box 1: Hover Grow */
+    .box-1:hover {
+      transform: scale(1.1);
+    }
+
+    /* Box 2: Rotate */
+    .box-2:hover {
+      transform: rotate(15deg);
+    }
+
+    /* Box 3: Shadow Pulse */
+    .box-3:hover {
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    }
+
+    /* Box 4: Border Color Change */
+    .box-4 {
+      border: 4px solid #ccc;
+    }
+    .box-4:hover {
+      border-color: #007bff;
+    }
+
+    /* Box 5: Flip Horizontal */
+    .box-5:hover {
+      transform: scaleX(-1);
+    }
+
+    /* Box 6: Skew */
+    .box-6:hover {
+      transform: skew(10deg, 10deg);
+    }
+
+    /* Box 7: Background Fade */
+    .box-7 {
+      background-color: #ffe0e0;
+    }
+    .box-7:hover {
+      background-color: #ff4d4d;
+    }
+
+    /* Box 8: Scale Down */
+    .box-8:hover {
+      transform: scale(0.9);
+    }
+
+    /* Box 9: Text Color Change */
+    .box-9 {
+      color: #333;
+    }
+    .box-9:hover {
+      color: #ff6600;
+    }
+
+    /* Box 10: Rotate + Scale */
+    .box-10:hover {
+      transform: rotate(10deg) scale(1.1);
+    }
+    
+    /* Box 11: Border Radius Expand */
+.box-11:hover {
+  border-radius: 50%;
+}
+
+/* Box 12: Grayscale Filter */
+.box-12 {
+  background-image: url('https://via.placeholder.com/200');
+  background-size: cover;
+  color: transparent;
+}
+.box-12:hover {
+  filter: grayscale(100%);
+}
+
+/* Box 13: Slide Right */
+.box-13:hover {
+  transform: translateX(20px);
+}
+
+/* Box 14: Rotate Y */
+.box-14:hover {
+  transform: rotateY(180deg);
+}
+
+/* Box 15: Glow Effect */
+.box-15:hover {
+  box-shadow: 0 0 15px #00f, 0 0 30px #0ff;
+}
+
+/* Box 16: Opacity Fade */
+.box-16:hover {
+  opacity: 0.5;
+}
+
+/* Box 17: Bounce Animation */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+.box-17:hover {
+  animation: bounce 0.5s ease;
+}
+
+/* Box 18: Blur Effect */
+.box-18:hover {
+  filter: blur(3px);
+}
+
+/* Box 19: Text Shadow Glow */
+.box-19:hover {
+  text-shadow: 0 0 10px #ff6600, 0 0 20px #ff6600;
+}
+
+/* Box 20: Color Invert */
+.box-20:hover {
+  filter: invert(100%);
+}
+
+/* Box 21: Zoom with Shadow */
+.box-21:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Box 22: Tilt on Hover */
+.box-22:hover {
+  transform: rotateZ(8deg);
+}
+
+/* Box 23: Flip Y */
+.box-23:hover {
+  transform: rotateY(180deg);
+}
+
+/* Box 24: Rainbow Text */
+.box-24 {
+  background: linear-gradient(45deg, red, orange, yellow, green, blue, indigo, violet);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Box 25: Pop Out (3D) */
+.box-25:hover {
+  transform: perspective(500px) translateZ(30px);
+}
+
+/* Box 26: Vibrate Animation */
+@keyframes vibrate {
+  0% { transform: translate(0); }
+  25% { transform: translate(-2px, 2px); }
+  50% { transform: translate(2px, -2px); }
+  75% { transform: translate(-2px, 2px); }
+  100% { transform: translate(0); }
+}
+.box-26:hover {
+  animation: vibrate 0.2s infinite;
+}
+
+/* Box 27: Inset Shadow */
+.box-27 {
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.2);
+}
+.box-27:hover {
+  box-shadow: inset 0 0 20px rgba(0,0,0,0.4);
+}
+
+/* Box 28: Gradient Background on Hover */
+.box-28 {
+  background: #ddd;
+}
+.box-28:hover {
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  color: white;
+}
+
+/* Box 29: Text Zoom */
+.box-29:hover {
+  font-size: 20px;
+}
+
+/* Box 30: Spin */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.box-30:hover {
+  animation: spin 1s linear infinite;
+}
+
+/* Box 31: Slide Left */
+.box-31:hover {
+  transform: translateX(-20px);
+}
+
+/* Box 32: Zoom In and Rotate */
+.box-32:hover {
+  transform: scale(1.2) rotate(10deg);
+}
+
+/* Box 33: Text Flicker */
+@keyframes flicker {
+  0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% {
+    opacity: 1;
+  }
+  20%, 22%, 24%, 55% {
+    opacity: 0;
+  }
+}
+.box-33:hover {
+  animation: flicker 0.8s infinite;
+}
+
+/* Box 34: Gradient Text */
+.box-34 {
+  background: linear-gradient(to right, #30CFD0, #330867);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Box 35: Slide Up */
+.box-35:hover {
+  transform: translateY(-20px);
+}
+
+/* Box 36: Slide Down */
+.box-36:hover {
+  transform: translateY(20px);
+}
+
+/* Box 37: Pulse Scale Animation */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+.box-37:hover {
+  animation: pulse 1s infinite;
+}
+
+/* Box 38: Hue Rotation */
+.box-38:hover {
+  filter: hue-rotate(180deg);
+}
+
+/* Box 39: Border Glow on Hover */
+.box-39 {
+  border: 2px solid #aaa;
+}
+.box-39:hover {
+  border-color: #0ff;
+  box-shadow: 0 0 10px #0ff;
+}
+
+/* Box 40: Card Flip Effect */
+.box-40 {
+  perspective: 1000px;
+}
+.box-40:hover {
+  transform: rotateY(180deg);
+}
+
+/* Box 41: Ripple Effect */
+@keyframes ripple {
+  0% { box-shadow: 0 0 0 0 rgba(0, 123, 255, 0.7); }
+  100% { box-shadow: 0 0 0 20px rgba(0, 123, 255, 0); }
+}
+.box-41:hover {
+  animation: ripple 0.6s ease-out;
+}
+
+/* Box 42: Color Rotate Hue */
+.box-42:hover {
+  filter: hue-rotate(360deg);
+  transition: filter 1s;
+}
+
+/* Box 43: Zoom Background */
+.box-43 {
+  background-image: url('https://via.placeholder.com/200');
+  background-size: 100%;
+  color: transparent;
+}
+.box-43:hover {
+  background-size: 120%;
+}
+
+/* Box 44: Diagonal Slide */
+.box-44:hover {
+  transform: translate(20px, -20px);
+}
+
+/* Box 45: Rotate X */
+.box-45:hover {
+  transform: rotateX(180deg);
+}
+
+/* Box 46: Perspective Tilt */
+.box-46 {
+  transform-style: preserve-3d;
+}
+.box-46:hover {
+  transform: perspective(800px) rotateX(20deg) rotateY(20deg);
+}
+
+/* Box 47: Stretch on Hover */
+.box-47:hover {
+  transform: scaleX(1.3);
+}
+
+/* Box 48: Shadow Pop */
+.box-48:hover {
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.4);
+}
+
+/* Box 49: Border Fill Animation */
+.box-49 {
+  position: relative;
+  z-index: 0;
+}
+.box-49::
+
+
+  </style>
+</head>
+<body>
+
+  <div class="effect-box box-1">Grow on Hover</div>
+  <div class="effect-box box-2">Rotate</div>
+  <div class="effect-box box-3">Shadow Pulse</div>
+  <div class="effect-box box-4">Border Change</div>
+  <div class="effect-box box-5">Flip X</div>
+  <div class="effect-box box-6">Skew</div>
+  <div class="effect-box box-7">Background Fade</div>
+  <div class="effect-box box-8">Shrink</div>
+  <div class="effect-box box-9">Text Color</div>
+  <div class="effect-box box-10">Rotate + Grow</div>
+
+  <div class="effect-box box-11">Border Radius Expand</div>
+  <div class="effect-box box-12">Grayscale Image</div>
+  <div class="effect-box box-13">Slide Right</div>
+  <div class="effect-box box-14">Rotate Y</div>
+  <div class="effect-box box-15">Glow</div>
+  <div class="effect-box box-16">Opacity Fade</div>
+  <div class="effect-box box-17">Bounce</div>
+  <div class="effect-box box-18">Blur</div>
+  <div class="effect-box box-19">Text Shadow</div>
+  <div class="effect-box box-20">Color Invert</div>
+  
+    <div class="effect-box box-21">Zoom + Shadow</div>
+  <div class="effect-box box-22">Tilt</div>
+  <div class="effect-box box-23">Flip Y</div>
+  <div class="effect-box box-24">Rainbow Text</div>
+  <div class="effect-box box-25">Pop Out</div>
+  <div class="effect-box box-26">Vibrate</div>
+  <div class="effect-box box-27">Shadow Inner</div>
+  <div class="effect-box box-28">Gradient Background</div>
+  <div class="effect-box box-29">Text Zoom</div>
+  <div class="effect-box box-30">Spin</div>
+  
+    <div class="effect-box box-31">Slide Left</div>
+  <div class="effect-box box-32">Zoom In + Rotate</div>
+  <div class="effect-box box-33">Text Flicker</div>
+  <div class="effect-box box-34">Gradient Text</div>
+  <div class="effect-box box-35">Slide Up</div>
+  <div class="effect-box box-36">Slide Down</div>
+  <div class="effect-box box-37">Pulse Scale</div>
+  <div class="effect-box box-38">Hue Shift</div>
+  <div class="effect-box box-39">Border Glow</div>
+  <div class="effect-box box-40">Card Flip</div>
+  
+    <div class="effect-box box-41">Ripple Effect</div>
+  <div class="effect-box box-42">Color Rotate</div>
+  <div class="effect-box box-43">Zoom Background</div>
+  <div class="effect-box box-44">Diagonal Slide</div>
+  <div class="effect-box box-45">Rotate on X</div>
+  <div class="effect-box box-46">Perspective Tilt</div>
+  <div class="effect-box box-47">Stretch</div>
+  <div class="effect-box box-48">Shadow Pop</div>
+  <div class="effect-box box-49">Border Fill</div>
+  <div class="effect-box box-50">Glow Pulse</div>
+
+
+
+</body>
+</html>
+
